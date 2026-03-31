@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>牛日常 Eatery Steak | 潮州質感牛排首選</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="https://cloudflare.com"/>
+    <style>
+        :root {
+            --gold: #e67e22;
+            --dark-gold: #d35400;
+            --bg-dark: #121212;
+            --card-bg: #1e1e1e;
+            --text-light: #f5f5f5;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Noto Sans TC', sans-serif; }
+
+        body { background-color: var(--bg-dark); color: var(--text-light); }
+
+        /* 背景影片或大圖區域 */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), 
+                        url('https://unsplash.com');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* 視差滾動效果 */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 { 
+            font-size: 4rem; 
+            font-weight: 900; 
+            letter-spacing: 5px; 
+            color: var(--gold);
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero p { font-size: 1.5rem; margin-top: 10px; opacity: 0.9; }
+
+        /* 導覽資訊欄 */
+        .quick-info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            margin-top: -50px;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .info-item { text-align: center; }
+        .info-item i { color: var(--gold); font-size: 1.5rem; margin-bottom: 8px; }
+        .info-item div { font-size: 0.9rem; font-weight: bold; }
+
+        /* 菜單區塊 */
+        .section-title {
+            text-align: center;
+            margin: 80px 0 40px;
+        }
+        .section-title h2 { font-size: 2.5rem; display: inline-block; border-bottom: 3px solid var(--gold); padding-bottom: 10px; }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+        .menu-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .menu-category {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            transition: 0.4s;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #333;
+        }
+
+        .menu-category:hover { 
+            transform: translateY(-10px); 
+            border-color: var(--gold);
+            box-shadow: 0 10px 30px rgba(230, 126, 34, 0.2);
+        }
+
+        .menu-category h3 { 
+            color: var(--gold); 
+            margin-bottom: 25px; 
+            font-size: 1.5rem; 
+            display: flex; 
+            align-items: center; 
+            gap: 10px;
+        }
+
+        .food-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #333;
+        }
+
+        .food-name { font-size: 1.1rem; font-weight: 500; }
+        .food-price { color: var(--gold); font-weight: 800; font-family: 'Arial'; }
+
+        /* 行動呼籲按鈕 */
+        .cta-section {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(to bottom, var(--bg-dark), #000);
+        }
+
+        .btn-main {
+            padding: 18px 45px;
+            background: var(--gold);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+            box-shadow: 0 5px 20px rgba(230, 126, 34, 0.4);
+        }
+
+        .btn-main:hover {
+            background: var(--dark-gold);
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(230, 126, 34, 0.6);
+        }
+
+        footer {
+            padding: 50px;
+            text-align: center;
+            background: #0a0a0a;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* 手機版優化 */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .quick-info { flex-direction: column; width: 90%; gap: 20px; }
+            .menu-wrapper { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1 class="animate__animated animate__fadeInDown">牛日常</h1>
+        <p class="animate__animated animate__fadeInUp animate__delay-1s">EATERY STEAK ‧ 每日鮮切的高級體驗</p>
+    </section>
+
+    <div class="quick-info animate__animated animate__fadeIn">
+        <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>屏東縣潮州鎮永坤路8號</div>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>08 789 1518</div>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div>17:00 - 售完為止</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>嚴選菜單</h2>
+        </div>
+
+        <div class="menu-wrapper">
+            <!-- 類別 1 -->
+            <div class="menu-category">
+                <h3><i class="fas fa-fire"></i> 經典醬汁排餐</h3>
+                <div class="food-item">
+                    <span class="food-name">日常骰子牛</span>
+                    <span class="food-price">$220</span>
+                </div>
+                <div class="food-item">
+                    <span class="food-name">厚切沙朗牛排</span>
+                    <span class="food-price">$200</span>
+                </div>
+                <div class="food-item">
+                    <span class="food-name">脆皮雞腿排</span>
+                    <span class="food-price">$160</span>
+                </div>
+                <div class="food-item">
+                    <span class="food-name">嫩煎沙朗牛排</span>
+                    <span class="food-price">$135</span>
+                </div>
+                <div class="food-item">
+                    <span class="food-name">香煎豬排</span>
+                    <span class="food-price">$130</span>
+                </div>
+                <div class="food-item" style="border:none">
+                    <span class="food-name">經典鐵板麵</span>
+                    <span class="food-price">$60</span>
+                </div>
+                <p style="font-size: 0.8rem; color: #888; margin-top: 15px;">* 可選經典黑胡椒醬 / 奶油蘑菇醬</p>
+            </div>
+
+            <!-- 類別 2 -->
+            <div class="menu-category">
+                <h3><i class="fas fa-star"></i> 人氣單點</h3>
+                <div class="food-item">
+                    <span class="food-name">單點 厚切牛</span>
+                    <span class="food-price">$150</span>
+                </div>
+                <div class="food-item">
+                    <span class="food-name">單點 脆皮雞</span>
+                    <span class="food-price">$95</span>
+                </div>
+                <div class="food-item">
+                    <span class="food-name">單點 嫩煎牛</span>
+                    <span class="food-price">$90</span>
+                </div>
+                <div class="food-item">
+                    <span class="food-name">單點 香煎豬</span>
+                    <span class="food-price">$75</span>
+                </div>
+                <div class="food-item">
+                    <span class="food-name">美式薯條 / 雞塊</span>
+                    <span class="food-price">$40</span>
+                </div>
+                <div class="food-item" style="border:none">
+                    <span class="food-name">奶油玉米濃湯</span>
+                    <span class="food-price">$20</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="cta-section">
+        <h2 style="margin-bottom: 30px;">準備好享受美味了嗎？</h2>
+        <a href="tel:087891518" class="btn-main">
+            <i class="fas fa-phone"></i> 立即撥打電話訂位
+        </a>
+        <div style="margin-top: 20px;">
+            <a href="https://google.com" target="_blank" style="color: #888; text-decoration: none;">
+                <i class="fas fa-location-arrow"></i> 開啟地圖導航
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2024 牛日常 Eatery Steak. All Rights Reserved.</p>
+        <p style="margin-top: 10px; font-size: 0.7rem;">潮州在地最強平價牛排館</p>
+    </footer>
+
+</body>
+</html>
